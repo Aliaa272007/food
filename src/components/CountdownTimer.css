@@ -1,0 +1,100 @@
+.countdown-timer {
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.countdown-timer.normal {
+  background: #e8f5e8;
+  border: 1px solid #4caf50;
+}
+
+.countdown-timer.warning {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+}
+
+.countdown-timer.urgent {
+  background: #f8d7da;
+  border: 1px solid #dc3545;
+}
+
+.countdown-timer.expired {
+  background: #f8f9fa;
+  border: 1px solid #6c757d;
+  opacity: 0.7;
+}
+
+.timer-display {
+  margin-bottom: 0.5rem;
+}
+
+.time-units {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.time-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 40px;
+}
+
+.time-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  line-height: 1;
+}
+
+.time-label {
+  font-size: 0.7rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+.expired-text {
+  font-size: 1rem;
+  color: #6c757d;
+  font-weight: bold;
+}
+
+.timer-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.countdown-timer.normal .timer-text {
+  color: #2e7d32;
+}
+
+.countdown-timer.warning .timer-text {
+  color: #f57c00;
+}
+
+.countdown-timer.urgent .timer-text {
+  color: #c62828;
+}
+
+.countdown-timer.expired .timer-text {
+  color: #6c757d;
+}
+
+@media (max-width: 768px) {
+  .time-unit {
+    min-width: 35px;
+  }
+  
+  .time-value {
+    font-size: 1rem;
+  }
+  
+  .time-label {
+    font-size: 0.6rem;
+  }
+}

@@ -1,0 +1,196 @@
+.rating-system {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  margin-top: 1rem;
+}
+
+.rating-system h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.stars-container {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.star:hover,
+.star.filled {
+  color: #ffc107;
+  transform: scale(1.1);
+}
+
+.rating-text {
+  text-align: center;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.comment-section {
+  margin-bottom: 1rem;
+}
+
+.comment-section textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.comment-section textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.submit-rating-btn {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-rating-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.submit-rating-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rating-success {
+  text-align: center;
+  padding: 2rem;
+}
+
+.rating-success h3 {
+  color: #4caf50;
+  margin-bottom: 0.5rem;
+}
+
+.rating-success p {
+  color: #666;
+}
+
+/* عرض التقييمات */
+.rating-display {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.average-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.rating-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.rating-display .stars {
+  display: flex;
+  gap: 0.2rem;
+}
+
+.rating-display .star {
+  font-size: 1.5rem;
+  cursor: default;
+}
+
+.rating-count {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.ratings-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.rating-item {
+  padding: 1rem;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.rating-item:last-child {
+  border-bottom: none;
+}
+
+.rating-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.rating-date {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.rating-comment {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .rating-system,
+  .rating-display {
+    padding: 1rem;
+  }
+  
+  .star {
+    font-size: 1.5rem;
+  }
+  
+  .rating-number {
+    font-size: 1.5rem;
+  }
+  
+  .rating-display .star {
+    font-size: 1.2rem;
+  }
+  
+  .rating-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
